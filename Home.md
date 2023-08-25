@@ -3,12 +3,30 @@ Here you can find additional information about the mod and certain features that
 # Blacklist weapons and mods
 You can blacklist certain weapons and mods by name or category, those weapons and mods will not show up as part of a randomized loadout. Simply edit the file "player_randomizer_blacklist.txt" in the saves directory and add names or types between the corresponding brackets.  
 The file should look like this:  
-`{"weapon_types":[],"weapons":[],"mods":[]}`  
+```json
+{
+  "weapons": [],
+  "mods": [],
+  "melee_weapons": [],
+  "throwables": [],
+  "armors": [],
+  "deployables": []
+}
+```
+
+Blocking certain types of equipment is done by adding its internal ID to the relevant list (the square brackets).  
+Your file could look something like this:  
+```json
+{
+  "weapons": ["m249", "amcar"],
+  "mods": ["wpn_fps_upg_m4_m_straight_vanilla"],
+  "melee_weapons": ["fists"],
+  "throwables": ["dynamite", "wpn_prj_ace"],
+  "armors": ["level_1"],
+  "deployables": ["bodybags_bag"]
+}
+```
   
-If you want to block a weapon category, add its name between the brackets after "weapon_types", if you want to block a specific weapon, use "weapons" and to block a certain mod use "mods".  
-Your file could look something like this:   
-`{"weapon_types":["minigun","grenade_launcher"],"weapons":["m249"],"mods":["wpn_fps_upg_m4_m_straight_vanilla"]}`  
-  
-This would block all weapons that fall into the category "minigun" or "grenade_launcher" as well as the KSP LMG ("m249") and block the Vintage Mag for the Car-4 weapon family ("wpn_fps_upg_m4_m_straight_vanilla").  
+This would block the KSP and Amcar ("m249", "amcar"), the Vintage Mag ("wpn_fps_upg_m4_m_straight_vanilla"), the Fists ("fists"), Dynamite and Ace of Spades ("dynamite", "wpn_prj_ace"), Suit ("level_1") and the Bodybags deployable ("bodybags_bag").  
   
 If you need to find out weapon or mod IDs, check the [modworkshop wiki](https://wiki.modworkshop.net/books/payday-2-mod-creation/chapter/data-tables).
