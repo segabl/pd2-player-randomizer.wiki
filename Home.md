@@ -1,7 +1,7 @@
 Here you can find additional information about the mod and certain features that aren't available or explained via the ingame menu.  
 
-# Blacklist weapons and mods
-You can blacklist certain weapons and mods by name or category, those weapons and mods will not show up as part of a randomized loadout. Simply edit the file "player_randomizer_blacklist.txt" in the saves directory and add names or types between the corresponding brackets.  
+# Blacklist
+You can block certain equipment from being selected by the randomizer. Simply edit the file `player_randomizer_blacklist.txt` in the `mods/saves` directory and add IDs between the corresponding brackets.  
 The file should look like this:  
 ```json
 {
